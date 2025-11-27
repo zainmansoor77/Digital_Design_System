@@ -1,0 +1,10 @@
+# rst_i(bit) op_i(hex) load_i(bit) data_i(hex) num_clock_wait(int)
+1 0 0 AB 1
+0 0 1 80 2
+0 1 1 81 2
+0 2 1 82 2
+0 3 1 83 2
+0 0 0 77 2
+0 1 0 00 10
+0 2 0 00 10
+0 3 0 00 256
